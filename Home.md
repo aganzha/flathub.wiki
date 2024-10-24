@@ -2,3 +2,5 @@ Welcome to the flathub wiki!
 
 https://github.com/user-attachments/assets/d3fe0575-7a0a-444c-938a-40af9e75bceb
 
+
+![Screenshot from 2024-10-24 06-41-30](https://github.com/user-attachments/assets/22f7b87d-42fd-4358-b719-5ea705df1f41)
